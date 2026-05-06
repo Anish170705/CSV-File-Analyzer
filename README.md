@@ -26,7 +26,6 @@ You can upload your own file or try out a sample dataset and instantly get insig
 
 ## 🧪 Try the App Online
 
-👉 **Live App:** [https://csv-excel-analyzer.streamlit.app/](https://csv-excel-analyzer.streamlit.app/) 
 
 ---
 
